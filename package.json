@@ -1,0 +1,17 @@
+{
+  "name": "ecovision",
+  "version": "1.0.0",
+  "description": "EcoVision — shahar va mahalla ekologik muammolarini xaritada qayd etish va kuzatish platformasi",
+  "type": "module",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js",
+    "build": "node --check server.js && node --check src/db.js && node --check src/auth.js && node --check src/seed.js",
+    "lint": "node --check server.js && node --check src/db.js && node --check src/auth.js && node --check src/seed.js",
+    "seed": "node src/seed.js --reset"
+  },
+  "engines": {
+    "node": ">=22.5.0"
+  }
+}

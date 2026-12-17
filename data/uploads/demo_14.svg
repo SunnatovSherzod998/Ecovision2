@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="640" viewBox="0 0 960 640">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#14b8a6"/><stop offset="1" stop-color="#115e59"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.7" cy="0.25" r="0.8">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.35"/><stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="960" height="640" fill="url(#g)"/>
+  <rect width="960" height="640" fill="url(#glow)"/>
+  <circle cx="120" cy="540" r="220" fill="#ffffff" opacity="0.07"/>
+  <circle cx="820" cy="120" r="160" fill="#ffffff" opacity="0.08"/>
+  <g opacity="0.16" fill="none" stroke="#ffffff" stroke-width="2">
+    <path d="M0 470 Q240 380 480 460 T960 430"/><path d="M0 510 Q240 420 480 500 T960 470"/>
+  </g>
+  <text x="70" y="120" font-size="34" font-family="Segoe UI, sans-serif" fill="#ffffff" opacity="0.9" font-weight="700">EcoVision</text>
+  <text x="70" y="158" font-size="18" font-family="Segoe UI, sans-serif" fill="#ffffff" opacity="0.7">Fuqaro xabari · Yakkasaroy</text>
+  <text x="480" y="360" font-size="190" text-anchor="middle" font-family="Segoe UI Emoji, Apple Color Emoji, sans-serif">♻️</text>
+  <text x="480" y="470" font-size="34" text-anchor="middle" font-family="Segoe UI, sans-serif" fill="#ffffff" font-weight="700">Boshqa</text>
+  <text x="480" y="510" font-size="20" text-anchor="middle" font-family="Segoe UI, sans-serif" fill="#ffffff" opacity="0.75">Xabar #14 · demo foto</text>
+</svg>

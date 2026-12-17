@@ -1,0 +1,6 @@
+{
+  "name": "EcoVision",
+  "description": "EcoVision — shahar va mahalla ekologik muammolarini xaritada qayd etish va kuzatish platformasi",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
